@@ -4,8 +4,8 @@
 import os
 
 LINE = (
-    "I woke you at 7:00, 7:09, and 7:18 — you snoozed, swore, and threw me "
-    "across the room, so I took the hint and went back to sleep too."
+    "I rang at 7:00, 7:09, and 7:18; you snoozed, swore, and threw me "
+    "across the room — so today I respected your boundaries and slept in."
 )
 
 
